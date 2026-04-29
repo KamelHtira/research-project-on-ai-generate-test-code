@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_103707",
+  "description": "Test waiting for a network response before checking page content using Playwright",
+  "framework": "playwright",
+  "code": "import asyncio\nfrom typing import Any\n\nimport pytest\nfrom playwright.async_api import Playwright, Browser, Page\n\n@pytest.fixture(scope=\"module\")\nasync def browser():\n    browser = None\n    async with Playwright().start() as p:\n        browser = await p.chromium.launch()\n        yield browser\n    await browser.close()\n\n@pytest.mark.asyncio\nasync def test_network_response_and_page_content(browser: Browser) -> None:\n    \"\"\"\n    Test waiting for a network response before checking page content using Playwright.\n    \"\"\"\n    async with browser.new_page() as page:\n        await page.goto(\"https://the-internet.herokuapp.com\")\n        await page.wait_for_selector(\"#header\")  # Wait for the header element to load\n        assert page.url == \"https://the-internet.herokuapp.com\"\n        assert await page.innerText(\"#login\") == \"Welcome to the-internet!\"\n\n        # Demo: Test waitForLoadState\n        await page.goto(\"https://the-internet.herokuapp.com/dynamic_loading/1\")\n        await page.waitForLoadState(state=\"networkidle\")  # Wait for network idle state\n        assert await page.$eval(\"#loadingcontent\", lambda el: el.textContent) == \"Hello World!\"",
+  "code_lines": 29
+}

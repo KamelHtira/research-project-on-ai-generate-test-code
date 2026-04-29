@@ -1,0 +1,85 @@
+{
+  "sample_id": "20260224_231519",
+  "total_errors": 10,
+  "is_valid": true,
+  "weighted_score": 2.0,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 10
+  },
+  "errors": [
+    {
+      "category": "style",
+      "message": "Line 18 exceeds 120 characters (124 chars)",
+      "line": 18,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 29 exceeds 120 characters (137 chars)",
+      "line": 29,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 30 exceeds 120 characters (134 chars)",
+      "line": 30,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 31 exceeds 120 characters (144 chars)",
+      "line": 31,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 32 exceeds 120 characters (132 chars)",
+      "line": 32,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 33 exceeds 120 characters (146 chars)",
+      "line": 33,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 34 exceeds 120 characters (135 chars)",
+      "line": 34,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 35 exceeds 120 characters (133 chars)",
+      "line": 35,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_checkbox_and_radio_button' missing docstring",
+      "line": 14,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_form_state' missing docstring",
+      "line": 24,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

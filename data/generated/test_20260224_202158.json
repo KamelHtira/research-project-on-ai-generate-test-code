@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260224_202158",
+  "description": "Test user login with valid credentials using Playwright sync API",
+  "framework": "playwright",
+  "code": "import asyncio\nimport time\nfrom typing import Any\n\nimport pytest\nfrom playwright.async_api import Playwright, async_playwright\n\n@pytest.fixture(scope=\"function\")\nasync def browser():\n    async with async_playwright() as p:\n        browser = await p.chromium.launch()\n        yield browser\n        await browser.close()\n\n@pytest.mark.asyncio\nasync def test_user_login(browser: Playwright) -> None:\n    \"\"\"Test user login with valid credentials using Playwright sync API\"\"\"\n\n    # Navigate to the login page\n    browser = await browser.new_tab(url=\"https://the-internet.herokuapp.com/login\")\n    page = await browser.current_page()\n\n    # Enter username and password\n    await page.fill(\"#username\", \"tom\")\n    await page.fill(\"#password\", \"London\")\n\n    # Click the login button\n    await page.click(\"#login\")\n\n    # Wait for the successful login message to appear\n    await page.wait_for_selector(\"#result > p\")\n\n    # Assert that the correct success message is displayed\n    assert (await page.inner_text(\"#result > p\")) == \"You logged into a secure area!\"\n\n    # Close the browser in a finally block or fixture teardown\n    await browser.close()",
+  "code_lines": 37
+}

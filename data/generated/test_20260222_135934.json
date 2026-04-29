@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_135934",
+  "description": "Test cross-browser compatibility by parametrizing browser type for the same test",
+  "framework": "selenium",
+  "code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\n@pytest.fixture(scope=\"function\")\ndef browser():\n    browsers = {\n        \"chrome\": webdriver.Chrome,\n        \"firefox\": webdriver.Firefox,\n        # Add more browsers as needed\n    }\n\n    def _create_browser(browser_type):\n        browser = browsers[browser_type]()\n        WebDriverWait(browser, 10)  # implicit wait for 10 seconds\n        return browser\n\n    yield from _create_browser(\"chrome\")  # Start with Chrome by default\n\n    def teardown():\n        browser.quit()\n\n    yield teardown\n\n@pytest.mark.parametrize(\"browser\", [\"chrome\", \"firefox\"])\ndef test_cross_browser_compatibility(browser):\n    \"\"\"\n    Test cross-browser compatibility by visiting the same webpage in different browsers.\n    \"\"\"\n    with browser:\n        browser.get(\"https://the-internet.herokuapp.com\")\n        WebDriverWait(browser, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, \"#content h1\")))\n\n        # Add assertions for actual behavior validation\n        assert browser.find_element(By.CSS_SELECTOR, \"#content h1\").text == \"Welcome to the-internet\"",
+  "code_lines": 37
+}

@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_141051",
+  "description": "Test search results using Page Object pattern with SearchPage and ResultsPage",
+  "framework": "playwright",
+  "code": "import pytest\nfrom playwright.sync_api import Playwright, browsers, pages\n\n@pytest.fixture(scope='module')\ndef browser():\n    pytest_playwright = Playwright()\n    yield pytest_playwright.chromium.launch()\n    pytest_playwright.stop()\n\nclass SearchPage:\n    def __init__(self, page):\n        self.page = page\n\n    def go_to(self, url):\n        self.page.navigate(url)\n\n    def search(self, query):\n        self.page.fill('#search-field', query)\n        self.page.click('#search-button')\n\nclass ResultsPage:\n    def __init__(self, page):\n        self.page = page\n\n    def has_result(self, result_text):\n        return self.page.query_selector('#results .result-item:has-text(\"{}\")'.format(result_text)) is not None\n\ndef test_search(browser):\n    with browser:\n        search_page = SearchPage(browser.new_page())\n        search_page.go_to('https://the-internet.herokuapp.com/search')\n        search_page.search('example text')\n        results_page = ResultsPage(browser.current_context.pages[1])\n        assert results_page.has_result('example text'), 'Search result not found'",
+  "code_lines": 34
+}

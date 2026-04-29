@@ -1,0 +1,29 @@
+{
+  "sample_id": "20260222_135151",
+  "total_errors": 2,
+  "is_valid": true,
+  "weighted_score": 0.4,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 2
+  },
+  "errors": [
+    {
+      "category": "style",
+      "message": "Test function 'test_network_error' missing docstring",
+      "line": 13,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_no_error_message_when_online' missing docstring",
+      "line": 21,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

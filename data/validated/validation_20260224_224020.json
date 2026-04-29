@@ -1,0 +1,50 @@
+{
+  "sample_id": "20260224_224020",
+  "total_errors": 5,
+  "is_valid": false,
+  "weighted_score": 1.6,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 1,
+    "style": 4
+  },
+  "errors": [
+    {
+      "category": "semantic",
+      "message": "Test function 'test_modal_dialog' has no assertions",
+      "line": 14,
+      "severity": 0.8,
+      "suggestion": "Add assert statements to validate behavior"
+    },
+    {
+      "category": "style",
+      "message": "Line 19 exceeds 120 characters (121 chars)",
+      "line": 19,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 26 exceeds 120 characters (139 chars)",
+      "line": 26,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 33 exceeds 120 characters (146 chars)",
+      "line": 33,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_modal_dialog' missing docstring",
+      "line": 14,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

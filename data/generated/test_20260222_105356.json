@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_105356",
+  "description": "Test using a pytest fixture for Playwright browser context setup and teardown",
+  "framework": "playwright",
+  "code": "import asyncio\nfrom typing import Any\n\nimport pytest\nfrom playwright.async_api import Playwright, async_playwright\n\n@pytest.fixture(scope=\"function\")\nasync def browser():\n    async with async_playwright() as p:\n        browser = await p.chromium.launch()\n        yield browser\n        await browser.close()\n\n@pytest.mark.asyncio\nasync def test_example_page(browser: Playwright) -> None:\n    \"\"\"\n    Test example page using Playwright fixture for browser context setup and teardown\n    \"\"\"\n    async with browser.new_context() as ctx:\n        page = await ctx.new_page()\n        await page.goto(\"https://the-internet.herokuapp.com/\")\n        await page.wait_for_selector(\"#login\")\n\n        assert page.url == \"https://the-internet.herokuapp.com/\"\n\n        await page.fill(\"#username\", \"tommytester\")\n        await page.fill(\"#password\", \"LetMeIn123!\")\n        await page.click(\"#login\")\n\n        await page.wait_for_selector(\"#content > h4\")\n        assert page.inner_text(\"#content > h4\") == \"Welcome to the secure area. When you are done click logout below.\"",
+  "code_lines": 31
+}

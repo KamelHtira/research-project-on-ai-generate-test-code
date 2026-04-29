@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_125148",
+  "description": "Test table filtering by entering text in a filter input and verifying rows",
+  "framework": "playwright",
+  "code": "import asyncio\nimport pytest\nfrom playwright.async_api import Playwright, async_playwright\n\n@pytest.fixture(scope=\"module\")\nasync def browser():\n    browser = await async_playwright().start()\n    yield browser\n    await browser.close()\n\n@pytest.mark.asyncio\nasync def test_table_filtering(browser):\n    # Start a new browser instance\n    browser = await browser.launch(headless=True)\n    page = await browser.new_page()\n\n    # Navigate to the demo URL\n    await page.goto(\"https://the-internet.herokuapp.com/tables\")\n\n    # Wait for table and filter input to load\n    await page.wait_for_selector('#table1')\n    filter_input = await page.$(\"#the-table-filter\")\n\n    # Type the filter text and click go button\n    await filter_input.fill(\"John\")\n    await page.click(\"#the-table-filter-form > button\")\n\n    # Wait for filtered table to load\n    await page.wait_for_selector('#table1 tbody tr:nth-child(even)')\n\n    # Get all rows in the table and verify that they contain \"John\"\n    rows = await page.query_selector_all(\"#table1 tbody tr\")\n    for row in rows:\n        cells = await row.$x(\".//td\")\n        assert any([cell.get_text() == \"John\" for cell in cells])\n\n    # Close the browser\n    await browser.close()",
+  "code_lines": 38
+}

@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_134351",
+  "description": "Test breadcrumb navigation links lead to correct parent pages",
+  "framework": "selenium",
+  "code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support import expected_conditions as EC\nfrom selenium.webdriver.support.ui import WebDriverWait\n\n@pytest.fixture(scope=\"function\")\ndef driver():\n    driver = webdriver.Firefox()\n    yield driver\n    driver.quit()\n\ndef test_breadcrumb_navigation(driver):\n    url = \"https://the-internet.herokuapp.com\"\n    driver.get(url)\n    driver.implicitly_wait(10)\n\n    # Navigate to the 'Hover Page'\n    hover_link = driver.find_element(By.CSS_SELECTOR, \"#content > div:nth-child(1) > ul > li:nth-child(2) > a\")\n    hover_link.click()\n\n    # Wait for the page to load and verify we are on the correct page\n    expected_page = \"https://the-internet.herokuapp.com/hover\"\n    wait = WebDriverWait(driver, 10)\n    assert driver.current_url == expected_page\n\n    # Find the parent breadcrumb link and click it\n    parent_link = wait.until(EC.presence_of_element_located((By.CSS_SELECTOR, \".breadcrumbs > li:nth-child(2) > a\")))\n    parent_link.click()\n\n    # Wait for the new page to load and verify we are on the correct parent page\n    expected_parent_page = \"https://the-internet.herokuapp.com\"\n    wait.until(EC.url_to_be(expected_parent_page))",
+  "code_lines": 33
+}

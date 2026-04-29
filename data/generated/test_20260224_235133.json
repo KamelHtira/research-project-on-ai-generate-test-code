@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260224_235133",
+  "description": "Test search results highlight the matched search term in results",
+  "framework": "playwright",
+  "code": "import asyncio\nfrom pytest import fixture, mark\nimport playwright\n\n@pytest.fixture(scope=\"function\")\nasync def browser():\n    browser = await playwright.chromium.launch()\n    yield browser\n    await browser.close()\n\n@mark.asyncio\nasync def test_search_highlighting(browser):\n    \"\"\"Test search results highlight the matched search term in results\"\"\"\n\n    async with browser.new_tab() as page:\n        await page.goto(\"https://the-internet.herokuapp.com/search\")\n        await page.fill('#search-query', 'example')\n        await page.click('.submit')\n        await page.wait_for_selector('#content > div:nth-child(1) > p:nth-child(2) > a:nth-child(1)')\n\n        search_result = await page.$eval('#content > div:nth-child(1) > p:nth-child(2) > a:nth-child(1)', el => el.textContent)\n        assert 'example' in search_result\n\n        highlighted_search = await page.$eval('#content > div:nth-child(1) > p:nth-child(2) > strong', el => el.textContent)\n        assert search_result == f\"{highlighted_search}example\"",
+  "code_lines": 25
+}

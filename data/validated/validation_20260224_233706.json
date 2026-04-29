@@ -1,0 +1,29 @@
+{
+  "sample_id": "20260224_233706",
+  "total_errors": 2,
+  "is_valid": false,
+  "weighted_score": 1.2,
+  "error_counts": {
+    "syntax": 1,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 1
+  },
+  "errors": [
+    {
+      "category": "syntax",
+      "message": "invalid syntax",
+      "line": 22,
+      "severity": 1.0,
+      "suggestion": "Fix syntax near: filter_input = await page.$('#tableFilterInput')"
+    },
+    {
+      "category": "style",
+      "message": "Line 30 exceeds 120 characters (146 chars)",
+      "line": 30,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    }
+  ]
+}

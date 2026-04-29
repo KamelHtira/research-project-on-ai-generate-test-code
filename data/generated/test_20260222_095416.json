@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_095416",
+  "description": "Test user login with valid credentials on a demo website using Selenium",
+  "framework": "selenium",
+  "code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\n@pytest.fixture(scope=\"function\")\ndef driver():\n    driver = webdriver.Firefox()  # Use Chrome if Firefox is not preferred\n    yield driver\n    driver.quit()\n\ndef test_user_login(driver):\n    \"\"\"Test user login with valid credentials on demo website\"\"\"\n\n    URL = \"https://the-internet.herokuapp.com/login\"\n    driver.get(URL)\n\n    username_field = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.NAME, 'username')))\n    password_field = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.NAME, 'password')))\n    login_button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.NAME, 'login')))\n\n    username_field.send_keys(\"admin\")\n    password_field.send_keys(\"password\")\n    login_button.click()\n\n    assert driver.current_url == f\"{URL}/secure\"  # Assert the user is redirected to the secured page after login\n\n    secure_page_element = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.LINK_TEXT, \"secure area\")))\n    assert secure_page_element.is_displayed()  # Assert the 'Secure Area' link is displayed on the page",
+  "code_lines": 30
+}

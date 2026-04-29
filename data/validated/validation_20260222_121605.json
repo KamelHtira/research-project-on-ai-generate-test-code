@@ -1,0 +1,22 @@
+{
+  "sample_id": "20260222_121605",
+  "total_errors": 1,
+  "is_valid": true,
+  "weighted_score": 0.5,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 1,
+    "semantic": 0,
+    "style": 0
+  },
+  "errors": [
+    {
+      "category": "convention",
+      "message": "No test function found (must start with test_)",
+      "line": null,
+      "severity": 0.5,
+      "suggestion": "Rename functions to start with test_"
+    }
+  ]
+}

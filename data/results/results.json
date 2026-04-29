@@ -1,0 +1,3198 @@
+{
+  "samples": [
+    {
+      "sample_id": "20260222_095416",
+      "description": "Test user login with valid credentials on a demo website using Selenium",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.010544538497924805,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_095713",
+      "description": "Test login with invalid password and verify error message is displayed",
+      "original_error_count": 2,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.02933359146118164,
+      "iteration_error_counts": [
+        2,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_095924",
+      "description": "Test user login with valid credentials using Playwright sync API",
+      "original_error_count": 1,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 1.0,
+      "weighted_score_after": 1.0,
+      "iterations_used": 2,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 1,
+        "model_based": 1
+      },
+      "correction_time_seconds": 165.04983711242676,
+      "iteration_error_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_100353",
+      "description": "Test clicking navigation menu links and verifying page titles change",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.02748703956604004,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_100529",
+      "description": "Test that clicking the logo redirects to the homepage",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.010651350021362305,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_100706",
+      "description": "Test submitting a contact form with all required fields filled",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.012552976608276367,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_100909",
+      "description": "Test form validation by submitting empty required fields and checking error messages",
+      "original_error_count": 2,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.049540042877197266,
+      "iteration_error_counts": [
+        2,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_101203",
+      "description": "Test filling and submitting a registration form using Playwright",
+      "original_error_count": 1,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 1.0,
+      "weighted_score_after": 1.0,
+      "iterations_used": 2,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 1,
+        "model_based": 1
+      },
+      "correction_time_seconds": 223.24863409996033,
+      "iteration_error_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_101746",
+      "description": "Test selecting an option from a dropdown menu and verifying the selection",
+      "original_error_count": 4,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 1,
+        "convention": 0,
+        "semantic": 0,
+        "style": 3
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 1.5,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.026464462280273438,
+      "iteration_error_counts": [
+        4,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_101938",
+      "description": "Test uploading a file through a file input and verifying the upload succeeded",
+      "original_error_count": 3,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 3
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.6000000000000001,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.03647112846374512,
+      "iteration_error_counts": [
+        3,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_102154",
+      "description": "Test login with multiple sets of credentials using pytest.mark.parametrize",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.011054754257202148,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_102413",
+      "description": "Test search functionality with multiple queries and verify result counts using parametrize",
+      "original_error_count": 3,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 3
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "weighted_score_before": 0.6000000000000001,
+      "weighted_score_after": 0.2,
+      "iterations_used": 3,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 2,
+        "model_based": 1
+      },
+      "correction_time_seconds": 248.87567138671875,
+      "iteration_error_counts": [
+        3,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_103048",
+      "description": "Test form submission with various invalid inputs using parametrized test data",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.040946006774902344,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_103312",
+      "description": "Test loading dynamic content with explicit WebDriverWait and expected_conditions",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.01364278793334961,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_103447",
+      "description": "Test waiting for an AJAX spinner to disappear before asserting content",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.020781517028808594,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_103707",
+      "description": "Test waiting for a network response before checking page content using Playwright",
+      "original_error_count": 1,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 1.0,
+      "weighted_score_after": 1.0,
+      "iterations_used": 2,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 1,
+        "model_based": 1
+      },
+      "correction_time_seconds": 182.591566324234,
+      "iteration_error_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_104156",
+      "description": "Test that a success toast notification appears after form submission",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.01022028923034668,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_104350",
+      "description": "Test that a table displays the correct number of rows after filtering",
+      "original_error_count": 2,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0.2,
+      "iterations_used": 3,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 2,
+        "model_based": 1
+      },
+      "correction_time_seconds": 217.9710819721222,
+      "iteration_error_counts": [
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_104945",
+      "description": "Test that URL changes correctly after clicking a link",
+      "original_error_count": 2,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.03772330284118652,
+      "iteration_error_counts": [
+        2,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_105129",
+      "description": "Test using a pytest fixture that sets up and tears down a Selenium WebDriver",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.009716272354125977,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_105356",
+      "description": "Test using a pytest fixture for Playwright browser context setup and teardown",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.012532949447631836,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_105536",
+      "description": "Test using a session-scoped fixture for browser reuse across multiple tests",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.011737585067749023,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_105727",
+      "description": "Test handling element not found exception with proper error messages",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.011704444885253906,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_105950",
+      "description": "Test timeout handling when an element takes too long to appear",
+      "original_error_count": 2,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.029932737350463867,
+      "iteration_error_counts": [
+        2,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_110211",
+      "description": "Test retry logic for flaky element interactions using a custom retry decorator",
+      "original_error_count": 3,
+      "final_error_count": 2,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 3
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "weighted_score_before": 0.6000000000000001,
+      "weighted_score_after": 0.4,
+      "iterations_used": 3,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 2,
+        "model_based": 1
+      },
+      "correction_time_seconds": 210.49335479736328,
+      "iteration_error_counts": [
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "sample_id": "20260222_110828",
+      "description": "Test login using a Page Object Model pattern with LoginPage class",
+      "original_error_count": 2,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.0549771785736084,
+      "iteration_error_counts": [
+        2,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_111150",
+      "description": "Test shopping cart flow using Page Object classes for ProductPage and CartPage",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.034229278564453125,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_111619",
+      "description": "Test multi-page navigation using Page Object pattern with Playwright",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.010561227798461914,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_111828",
+      "description": "Test creating a user via API, then logging in via UI and verifying the dashboard",
+      "original_error_count": 2,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.05205368995666504,
+      "iteration_error_counts": [
+        2,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_112120",
+      "description": "Test deleting an item via API and verifying it disappears from the UI",
+      "original_error_count": 3,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 3
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.6000000000000001,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.03977251052856445,
+      "iteration_error_counts": [
+        3,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_112318",
+      "description": "Test complete e-commerce checkout flow: add to cart, fill shipping, confirm order",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.015375137329101562,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_112643",
+      "description": "Test multi-step registration wizard with back and next navigation",
+      "original_error_count": 11,
+      "final_error_count": 2,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 11
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "weighted_score_before": 2.2,
+      "weighted_score_after": 0.4,
+      "iterations_used": 3,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 2,
+        "model_based": 1
+      },
+      "correction_time_seconds": 738.4578595161438,
+      "iteration_error_counts": [
+        11,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "sample_id": "20260222_114512",
+      "description": "Test drag-and-drop reordering of list items and verifying the new order",
+      "original_error_count": 1,
+      "final_error_count": 2,
+      "errors_by_category_before": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "weighted_score_before": 1.0,
+      "weighted_score_after": 1.2,
+      "iterations_used": 2,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 1,
+        "model_based": 1
+      },
+      "correction_time_seconds": 223.4942102432251,
+      "iteration_error_counts": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "sample_id": "20260222_115058",
+      "description": "Test that all images have alt attributes and all form inputs have labels",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.015079259872436523,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_115301",
+      "description": "Test that a navigation menu collapses into a hamburger menu on mobile viewport",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.03377270698547363,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_115521",
+      "description": "Test session expiration by verifying redirect to login after timeout",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.009267091751098633,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_115716",
+      "description": "Test search bar by entering a query and verifying results contain the search term",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.03451848030090332,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_115905",
+      "description": "Test pagination controls: next, previous, specific page number navigation",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.04423928260803223,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_120120",
+      "description": "Test opening a modal dialog, interacting with its contents, and closing it",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.039396047592163086,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_120337",
+      "description": "Test keyboard navigation: Tab through form fields and submit with Enter key",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.007720232009887695,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_120603",
+      "description": "Test login with empty username and password fields shows validation errors",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.048451900482177734,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_120839",
+      "description": "Test remember me checkbox persists login session after browser restart",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.06939053535461426,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_121132",
+      "description": "Test OAuth login flow by clicking social login button and verifying redirect",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.01239013671875,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_121404",
+      "description": "Test password reset flow by requesting reset email and verifying confirmation page",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.011193037033081055,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_121605",
+      "description": "Test that locked account shows appropriate lockout message after failed attempts",
+      "original_error_count": 1,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 1,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 1,
+        "style": 0
+      },
+      "weighted_score_before": 0.5,
+      "weighted_score_after": 0.8,
+      "iterations_used": 2,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 1,
+        "model_based": 1
+      },
+      "correction_time_seconds": 223.9619734287262,
+      "iteration_error_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_122142",
+      "description": "Test multi-step form wizard with validation on each step before proceeding",
+      "original_error_count": 10,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 10
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 2.0,
+      "weighted_score_after": 0,
+      "iterations_used": 3,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 2,
+        "model_based": 1
+      },
+      "correction_time_seconds": 534.7724747657776,
+      "iteration_error_counts": [
+        10,
+        5,
+        4,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_123445",
+      "description": "Test date picker input by selecting a date and verifying the value",
+      "original_error_count": 3,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 3
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.6000000000000001,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.02612614631652832,
+      "iteration_error_counts": [
+        3,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_123637",
+      "description": "Test autocomplete input field by typing partial text and selecting a suggestion",
+      "original_error_count": 4,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 1,
+        "convention": 0,
+        "semantic": 0,
+        "style": 3
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "weighted_score_before": 1.5,
+      "weighted_score_after": 0.2,
+      "iterations_used": 3,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 2,
+        "model_based": 1
+      },
+      "correction_time_seconds": 218.3783917427063,
+      "iteration_error_counts": [
+        4,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_124210",
+      "description": "Test checkbox and radio button selection and verify form state",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.03579568862915039,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_124434",
+      "description": "Test textarea character counter updates as user types",
+      "original_error_count": 2,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.04319262504577637,
+      "iteration_error_counts": [
+        2,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_124656",
+      "description": "Test sorting a table by clicking column headers and verifying order",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.03982353210449219,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_124936",
+      "description": "Test table row inline editing by double-clicking a cell and saving changes",
+      "original_error_count": 2,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.025906085968017578,
+      "iteration_error_counts": [
+        2,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_125148",
+      "description": "Test table filtering by entering text in a filter input and verifying rows",
+      "original_error_count": 1,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 1.0,
+      "weighted_score_after": 1.0,
+      "iterations_used": 2,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 1,
+        "model_based": 1
+      },
+      "correction_time_seconds": 176.86572098731995,
+      "iteration_error_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_125631",
+      "description": "Test infinite scroll loading by scrolling to bottom and verifying new items appear",
+      "original_error_count": 3,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 3
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.6000000000000001,
+      "weighted_score_after": 0,
+      "iterations_used": 3,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 2,
+        "model_based": 1
+      },
+      "correction_time_seconds": 222.76809287071228,
+      "iteration_error_counts": [
+        3,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_130223",
+      "description": "Test search with filters by applying category filter and verifying results match",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.010050773620605469,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_130437",
+      "description": "Test search results highlight the matched search term in results",
+      "original_error_count": 2,
+      "final_error_count": 2,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0.4,
+      "iterations_used": 2,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 1,
+        "model_based": 1
+      },
+      "correction_time_seconds": 165.0394310951233,
+      "iteration_error_counts": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "sample_id": "20260222_130858",
+      "description": "Test selecting multiple table rows with checkboxes and performing bulk delete",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.03189563751220703,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_131129",
+      "description": "Test that pagination displays correct total count and current page number",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.024631738662719727,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_131320",
+      "description": "Test confirmation dialog appears before deleting an item and cancel aborts",
+      "original_error_count": 1,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 1.0,
+      "weighted_score_after": 1.0,
+      "iterations_used": 2,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 1,
+        "model_based": 1
+      },
+      "correction_time_seconds": 218.69379210472107,
+      "iteration_error_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_131844",
+      "description": "Test nested modal dialogs by opening a modal from within another modal",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.03277111053466797,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_132127",
+      "description": "Test lazy-loaded images appear when scrolling into viewport",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.007082223892211914,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_132319",
+      "description": "Test WebSocket notification appears in real-time without page refresh",
+      "original_error_count": 1,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 1,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 1,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.5,
+      "weighted_score_after": 0.5,
+      "iterations_used": 2,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 1,
+        "model_based": 1
+      },
+      "correction_time_seconds": 235.159982919693,
+      "iteration_error_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_132934",
+      "description": "Test browser back button returns to previous page with correct state",
+      "original_error_count": 4,
+      "final_error_count": 2,
+      "errors_by_category_before": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 3
+      },
+      "errors_by_category_after": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "weighted_score_before": 1.6,
+      "weighted_score_after": 1.2,
+      "iterations_used": 5,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 3,
+        "model_based": 2
+      },
+      "correction_time_seconds": 667.6311495304108,
+      "iteration_error_counts": [
+        4,
+        3,
+        3,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "sample_id": "20260222_134351",
+      "description": "Test breadcrumb navigation links lead to correct parent pages",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.02135467529296875,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_134555",
+      "description": "Test sidebar menu expand and collapse with correct submenu visibility",
+      "original_error_count": 4,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 4
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.8,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.03540849685668945,
+      "iteration_error_counts": [
+        4,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_134808",
+      "description": "Test tooltip appears on hover over an info icon and disappears on mouseout",
+      "original_error_count": 2,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.02321457862854004,
+      "iteration_error_counts": [
+        2,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_135010",
+      "description": "Test 404 page displays when navigating to a non-existent URL",
+      "original_error_count": 3,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 3
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.6000000000000001,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.0264737606048584,
+      "iteration_error_counts": [
+        3,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_135151",
+      "description": "Test network error handling by simulating offline mode and verifying error message",
+      "original_error_count": 2,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.022446393966674805,
+      "iteration_error_counts": [
+        2,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_135337",
+      "description": "Test form submission error displays server error message to user",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.010610103607177734,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_135529",
+      "description": "Test stale element reference handling when DOM updates during interaction",
+      "original_error_count": 2,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.028485536575317383,
+      "iteration_error_counts": [
+        2,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_135731",
+      "description": "Test form validation messages for various invalid email formats using parametrize",
+      "original_error_count": 2,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.028796911239624023,
+      "iteration_error_counts": [
+        2,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_135934",
+      "description": "Test cross-browser compatibility by parametrizing browser type for the same test",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.00762486457824707,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_140128",
+      "description": "Test responsive layout breakpoints with parametrized viewport sizes",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.008050918579101562,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_140314",
+      "description": "Test that JavaScript console errors are captured after page load",
+      "original_error_count": 2,
+      "final_error_count": 2,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0.4,
+      "iterations_used": 2,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 1,
+        "model_based": 1
+      },
+      "correction_time_seconds": 202.01183414459229,
+      "iteration_error_counts": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "sample_id": "20260222_140836",
+      "description": "Test user profile edit using Page Object Model with ProfilePage and SettingsPage",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.011746644973754883,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_141051",
+      "description": "Test search results using Page Object pattern with SearchPage and ResultsPage",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.027223825454711914,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_141231",
+      "description": "Test using a parametrized fixture that provides different browser configurations",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.011560678482055664,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_141440",
+      "description": "Test using fixture dependency chain for database setup and browser initialization",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.009823799133300781,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_141651",
+      "description": "Test API-created data appears in UI table after page refresh",
+      "original_error_count": 2,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.04190635681152344,
+      "iteration_error_counts": [
+        2,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_141946",
+      "description": "Test UI form submission triggers correct API call with expected payload",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.008148908615112305,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_142126",
+      "description": "Test user onboarding flow from registration through profile completion wizard",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.012243032455444336,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_142424",
+      "description": "Test file upload, processing progress bar, and download of processed result",
+      "original_error_count": 1,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 1.0,
+      "weighted_score_after": 1.0,
+      "iterations_used": 2,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 1,
+        "model_based": 1
+      },
+      "correction_time_seconds": 284.39458894729614,
+      "iteration_error_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_143142",
+      "description": "Test ARIA roles are correctly applied to navigation and main content regions",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.00540614128112793,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_143343",
+      "description": "Test screen reader compatibility by verifying ARIA labels on interactive elements",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.009723424911499023,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_143627",
+      "description": "Test that images resize correctly when viewport width changes",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.007617950439453125,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_143817",
+      "description": "Test touch gesture simulation for swipe navigation on mobile viewport",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.015176773071289062,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_144135",
+      "description": "Test keyboard shortcuts for copy, paste, and undo in a text editor",
+      "original_error_count": 2,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.4,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.06177663803100586,
+      "iteration_error_counts": [
+        2,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_144619",
+      "description": "Test focus trap inside a modal dialog using Tab and Shift+Tab",
+      "original_error_count": 2,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 1.2,
+      "weighted_score_after": 1.0,
+      "iterations_used": 3,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 2,
+        "model_based": 1
+      },
+      "correction_time_seconds": 252.03151082992554,
+      "iteration_error_counts": [
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_145257",
+      "description": "Test color contrast ratio meets WCAG standards for all text elements",
+      "original_error_count": 4,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 4
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "weighted_score_before": 0.8,
+      "weighted_score_after": 0.2,
+      "iterations_used": 3,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 2,
+        "model_based": 1
+      },
+      "correction_time_seconds": 328.7185311317444,
+      "iteration_error_counts": [
+        4,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_150130",
+      "description": "Test that footer sticks to bottom on pages with minimal content",
+      "original_error_count": 1,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0.2,
+      "iterations_used": 2,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 1,
+        "model_based": 1
+      },
+      "correction_time_seconds": 192.2752673625946,
+      "iteration_error_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_150641",
+      "description": "Test shopping cart quantity update and price recalculation in real-time",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 1,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.8,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.0369722843170166,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_150858",
+      "description": "Test rich text editor toolbar buttons for bold italic and link insertion",
+      "original_error_count": 1,
+      "final_error_count": 2,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 1,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 2
+      },
+      "weighted_score_before": 0.5,
+      "weighted_score_after": 0.4,
+      "iterations_used": 2,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 1,
+        "model_based": 1
+      },
+      "correction_time_seconds": 385.82409167289734,
+      "iteration_error_counts": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "sample_id": "20260222_151854",
+      "description": "Test single page application route changes update URL and content correctly",
+      "original_error_count": 1,
+      "final_error_count": 1,
+      "errors_by_category_before": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 1,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 1.0,
+      "weighted_score_after": 1.0,
+      "iterations_used": 2,
+      "converged": false,
+      "strategies_used": {
+        "rule_based": 1,
+        "model_based": 1
+      },
+      "correction_time_seconds": 193.55877828598022,
+      "iteration_error_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sample_id": "20260222_152407",
+      "description": "Test that notification badge count updates after marking notifications as read",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.016732215881347656,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_152546",
+      "description": "Test that chart data updates when changing date range filter",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.02488422393798828,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_152803",
+      "description": "Test adding item to favorites list and verifying it appears in favorites page",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.0063037872314453125,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_152950",
+      "description": "Test drag and drop file upload zone accepts files and shows preview",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.011498689651489258,
+      "iteration_error_counts": [
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_153252",
+      "description": "Test concurrent session limit by logging in from two browsers simultaneously",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.025410175323486328,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_153506",
+      "description": "Test search autocomplete suggestions update as user types each character",
+      "original_error_count": 1,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 1
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0.2,
+      "weighted_score_after": 0,
+      "iterations_used": 1,
+      "converged": true,
+      "strategies_used": {
+        "rule_based": 1
+      },
+      "correction_time_seconds": 0.02243947982788086,
+      "iteration_error_counts": [
+        1,
+        0
+      ]
+    },
+    {
+      "sample_id": "20260222_153703",
+      "description": "Test page load performance by asserting page loads within acceptable time limit",
+      "original_error_count": 0,
+      "final_error_count": 0,
+      "errors_by_category_before": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "errors_by_category_after": {
+        "syntax": 0,
+        "import": 0,
+        "convention": 0,
+        "semantic": 0,
+        "style": 0
+      },
+      "weighted_score_before": 0,
+      "weighted_score_after": 0,
+      "iterations_used": 0,
+      "converged": true,
+      "strategies_used": {},
+      "correction_time_seconds": 0.005658388137817383,
+      "iteration_error_counts": [
+        0
+      ]
+    }
+  ],
+  "aggregate": {
+    "total_samples": 100,
+    "avg_original_errors": 1.29,
+    "avg_final_errors": 0.29,
+    "overall_error_reduction_pct": 77.5,
+    "convergence_rate": 78.0,
+    "avg_iterations": 0.99,
+    "error_rate_by_category": {
+      "syntax": {
+        "total_before": 10,
+        "total_after": 10,
+        "reduction_pct": 0.0
+      },
+      "import": {
+        "total_before": 2,
+        "total_after": 0,
+        "reduction_pct": 100.0
+      },
+      "convention": {
+        "total_before": 3,
+        "total_after": 1,
+        "reduction_pct": 66.7
+      },
+      "semantic": {
+        "total_before": 1,
+        "total_after": 1,
+        "reduction_pct": 0.0
+      },
+      "style": {
+        "total_before": 113,
+        "total_after": 17,
+        "reduction_pct": 85.0
+      }
+    },
+    "strategy_effectiveness": {
+      "rule_based": {
+        "total_uses": 74
+      },
+      "model_based": {
+        "total_uses": 25
+      }
+    },
+    "avg_weighted_score_before": 0.37,
+    "avg_weighted_score_after": 0.15
+  }
+}

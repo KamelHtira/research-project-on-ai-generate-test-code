@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_143627",
+  "description": "Test that images resize correctly when viewport width changes",
+  "framework": "playwright",
+  "code": "import asyncio\nfrom pytest import fixture, mark\nimport playwright.async_api as playwright\n\n@fixture(scope=\"function\")\nasync def browser():\n    browser = await playwright.chromium.launch()\n    yield browser\n    await browser.close()\n\n@mark.asyncio\nasync def test_image_resizing(browser):\n    \"\"\"Test that images resize correctly when viewport width changes\"\"\"\n\n    browser = await browser\n    page = await browser.new_page()\n\n    await page.goto(\"https://the-internet.herokuapp.com/\")\n    await page.click('a[href=\"/resizable\"]')\n\n    original_width = await page.evaluate('document.querySelector(\"#mw\").offsetWidth')\n\n    # Resize the viewport\n    await page.setViewportSize({\"width\": 300, \"height\": 400})\n\n    resized_width = await page.evaluate('document.querySelector(\"#mw\").offsetWidth')\n\n    assert original_width > resized_width, \"Image should be smaller after viewport resize\"\n\n    # Reset the viewport to default size and check if image returns to its original size\n    await page.setViewportSize({\"width\": 800, \"height\": 600})\n    final_width = await page.evaluate('document.querySelector(\"#mw\").offsetWidth')\n\n    assert original_width == final_width, \"Image should be back to its original size after viewport reset\"",
+  "code_lines": 34
+}

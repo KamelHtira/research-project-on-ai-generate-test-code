@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_103312",
+  "description": "Test loading dynamic content with explicit WebDriverWait and expected_conditions",
+  "framework": "selenium",
+  "code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\n@pytest.fixture(scope=\"function\")\ndef driver():\n    driver = webdriver.Firefox()\n    yield driver\n    driver.quit()\n\ndef test_load_dynamic_content(driver):\n    \"\"\"Test loading dynamic content using explicit WebDriverWait and expected_conditions\"\"\"\n    url = \"https://the-internet.herokuapp.com/dynamic_loading/1\"\n    driver.get(url)\n\n    start_button = driver.find_element(By.CSS_SELECTOR, \"#start button\")\n    start_button.click()\n\n    WebDriverWait(driver, 20).until(EC.presence_of_element_located((By.ID, \"finish\")))\n\n    finish_element = driver.find_element(By.ID, \"finish\")\n    assert finish_element.is_displayed()",
+  "code_lines": 24
+}

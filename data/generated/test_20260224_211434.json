@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260224_211434",
+  "description": "Test using a pytest fixture that sets up and tears down a Selenium WebDriver",
+  "framework": "selenium",
+  "code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\n@pytest.fixture(scope=\"function\")\ndef driver():\n    driver = webdriver.Firefox()  # Or any other browser you prefer\n    yield driver\n    driver.quit()\n\ndef test_example_page(driver):\n    \"\"\"Test example page loading and basic functionality.\"\"\"\n    url = \"https://the-internet.herokuapp.com\"\n    driver.get(url)\n\n    # Wait for the main page title to load (replace 'main page' with appropriate text if needed)\n    WebDriverWait(driver, 10).until(EC.title_contains('Welcome to the-internet'))\n\n    assert driver.title == \"Welcome to the-internet\"\n\n    # Find an element on the page and perform an action (e.g., click a button)\n    login_button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.CSS_SELECTOR, '#login-button')))\n    login_button.click()\n\n    # Check that the user is redirected to the correct page after clicking the button\n    WebDriverWait(driver, 10).until(EC.url_contains('/secure'))\n    assert driver.current_url == f\"{url}/secure\"",
+  "code_lines": 29
+}

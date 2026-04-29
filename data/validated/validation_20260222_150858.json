@@ -1,0 +1,22 @@
+{
+  "sample_id": "20260222_150858",
+  "total_errors": 1,
+  "is_valid": true,
+  "weighted_score": 0.5,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 1,
+    "semantic": 0,
+    "style": 0
+  },
+  "errors": [
+    {
+      "category": "convention",
+      "message": "print() found in test code; use logging or assertions instead",
+      "line": 24,
+      "severity": 0.5,
+      "suggestion": "Remove print() or replace with assert/logging"
+    }
+  ]
+}

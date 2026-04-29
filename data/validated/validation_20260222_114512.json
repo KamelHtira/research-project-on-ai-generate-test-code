@@ -1,0 +1,22 @@
+{
+  "sample_id": "20260222_114512",
+  "total_errors": 1,
+  "is_valid": false,
+  "weighted_score": 1.0,
+  "error_counts": {
+    "syntax": 1,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 0
+  },
+  "errors": [
+    {
+      "category": "syntax",
+      "message": "expression cannot contain assignment, perhaps you meant \"==\"?",
+      "line": 26,
+      "severity": 1.0,
+      "suggestion": "Fix syntax near: await helper.evaluate((target) => target.append(event), {'target': target})"
+    }
+  ]
+}

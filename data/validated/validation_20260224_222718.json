@@ -1,0 +1,36 @@
+{
+  "sample_id": "20260224_222718",
+  "total_errors": 3,
+  "is_valid": true,
+  "weighted_score": 0.6000000000000001,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 3
+  },
+  "errors": [
+    {
+      "category": "style",
+      "message": "Line 19 exceeds 120 characters (125 chars)",
+      "line": 19,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_nav_menu_collapses_on_mobile' missing docstring",
+      "line": 7,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_nav_menu_expands_on_desktop' missing docstring",
+      "line": 21,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

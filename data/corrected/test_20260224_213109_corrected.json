@@ -1,0 +1,11 @@
+{
+  "sample_id": "20260224_213109",
+  "original_code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support import expected_conditions as EC\nfrom selenium.webdriver.support.ui import WebDriverWait\n\ndef setup_fixture():\n    driver = webdriver.Firefox()  # Use your preferred browser (Chrome, Firefox, etc.)\n    yield driver\n    driver.quit()\n\n@pytest.mark.usefixtures(\"setup_fixture\")\ndef test_timeout_handling():\n    \"\"\"\n    Test timeout handling when an element takes too long to appear.\n    \"\"\"\n    driver = yield\n    driver.get(\"https://the-internet.herokuapp.com/dynamic_loading/1\")\n\n    start_time = time.time()\n    element = WebDriverWait(driver, 30).until(EC.presence_of_element_located((By.ID, 'load'))))\n\n    if time.time() - start_time > 5:\n        assert False, \"Element did not appear within the specified timeout.\"\n\n    assert element.is_displayed(), \"Element is not displayed.\"",
+  "corrected_code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support import expected_conditions as EC\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom time import time\n\ndef setup_fixture():\n    driver = webdriver.Firefox()  # Use your preferred browser (Chrome, Firefox, etc.)\n    yield driver\n    driver.quit()\n\n@pytest.mark.usefixtures(\"setup_fixture\")\ndef test_timeout_handling():\n    \"\"\"\n    Test timeout handling when an element takes too long to appear.\n    \"\"\"\n    driver = yield\n    driver.get(\"https://the-internet.herokuapp.com/dynamic_loading/1\")\n\n    start_time = time()\n    element = WebDriverWait(driver, 30).until(EC.presence_of_element_located((By.ID, 'load')))\n\n    if time() - start_time > 5:\n        assert False, \"Element did not appear within the specified timeout.\"\n\n    assert element.is_displayed(), \"Element is not displayed.\"",
+  "iterations": 2,
+  "converged": true,
+  "strategies_used": {
+    "rule_based": 1,
+    "model_based": 1
+  }
+}

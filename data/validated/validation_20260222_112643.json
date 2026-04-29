@@ -1,0 +1,92 @@
+{
+  "sample_id": "20260222_112643",
+  "total_errors": 11,
+  "is_valid": true,
+  "weighted_score": 2.2,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 11
+  },
+  "errors": [
+    {
+      "category": "style",
+      "message": "Line 29 exceeds 120 characters (144 chars)",
+      "line": 29,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 34 exceeds 120 characters (124 chars)",
+      "line": 34,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 35 exceeds 120 characters (126 chars)",
+      "line": 35,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 39 exceeds 120 characters (127 chars)",
+      "line": 39,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 40 exceeds 120 characters (131 chars)",
+      "line": 40,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 41 exceeds 120 characters (129 chars)",
+      "line": 41,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 47 exceeds 120 characters (138 chars)",
+      "line": 47,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 53 exceeds 120 characters (123 chars)",
+      "line": 53,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 58 exceeds 120 characters (137 chars)",
+      "line": 58,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 61 exceeds 120 characters (128 chars)",
+      "line": 61,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_multi_step_registration' missing docstring",
+      "line": 13,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_153703",
+  "description": "Test page load performance by asserting page loads within acceptable time limit",
+  "framework": "playwright",
+  "code": "import asyncio\nfrom time import sleep\n\nimport pytest\nfrom playwright.async_api import Playwright, sync_playwright\n\n@pytest.fixture(scope=\"function\")\nasync def browser():\n    browser = await sync_playwright().start()\n    yield browser\n    await browser.close()\n\n@pytest.mark.asyncio\nasync def test_page_load_performance(browser):\n    \"\"\"Test page load performance by asserting page loads within acceptable time limit.\"\"\"\n    async with browser.new_context() as context:\n        browser = context.new_page()\n        url = \"https://the-internet.herokuapp.com\"\n        await browser.goto(url)\n\n        start_time = sleep(1)  # Simulate a delay to mimic real user behavior\n        await browser.wait_for_load_state(state=\"networkidle\")\n\n        assert (sleep(1) - start_time) <= 5, \"Page load time exceeded acceptable limit\"",
+  "code_lines": 24
+}

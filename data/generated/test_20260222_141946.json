@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_141946",
+  "description": "Test UI form submission triggers correct API call with expected payload",
+  "framework": "playwright",
+  "code": "import asyncio\nfrom pytest import fixture, mark\nimport playwright\n\n@fixture(scope='function')\nasync def browser():\n    browser = await playwright.chromium.launch()\n    yield browser\n    await browser.close()\n\n@mark.asyncio\ndef test_form_submission(browser):\n    \"\"\"\n    Test UI form submission triggers correct API call with expected payload\n    \"\"\"\n    async with browser.new_tab() as page:\n        await page.goto('https://the-internet.herokuapp.com/forms')\n        await page.wait_for_selector('#task-description')\n\n        # Fill out the form and submit it\n        await page.fill('#task', 'Test Task')\n        await page.click('#form-submit')\n\n        # Wait for the API call to complete\n        await page.wait_for_load_state(state='networkidle')\n        await page.wait_for_selector('body > pre')\n\n        # Extract the API payload from the response and perform assertions\n        api_payload = await page.inner_text('body > pre')\n        expected_payload = 'POST /api HTTP/1.1\\nContent-Type: application/x-www-form-urlencoded; charset=UTF-8'\n        assert api_payload.startswith(expected_payload), f'API payload does not match expected format: {api_payload}'",
+  "code_lines": 31
+}

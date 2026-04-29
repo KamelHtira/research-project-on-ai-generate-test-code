@@ -1,0 +1,43 @@
+{
+  "sample_id": "20260222_101746",
+  "total_errors": 4,
+  "is_valid": false,
+  "weighted_score": 1.5,
+  "error_counts": {
+    "syntax": 0,
+    "import": 1,
+    "convention": 0,
+    "semantic": 0,
+    "style": 3
+  },
+  "errors": [
+    {
+      "category": "import",
+      "message": "'ActionChains' is used but not imported",
+      "line": null,
+      "severity": 0.9,
+      "suggestion": "Add: from selenium.webdriver.common.action_chains import ActionChains"
+    },
+    {
+      "category": "style",
+      "message": "Line 20 exceeds 120 characters (130 chars)",
+      "line": 20,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 25 exceeds 120 characters (122 chars)",
+      "line": 25,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_select_dropdown' missing docstring",
+      "line": 13,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

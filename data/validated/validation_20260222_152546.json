@@ -1,0 +1,22 @@
+{
+  "sample_id": "20260222_152546",
+  "total_errors": 1,
+  "is_valid": true,
+  "weighted_score": 0.2,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 1
+  },
+  "errors": [
+    {
+      "category": "style",
+      "message": "Test function 'test_chart_data_update' missing docstring",
+      "line": 13,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

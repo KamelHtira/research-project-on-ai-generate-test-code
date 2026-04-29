@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260224_212855",
+  "description": "Test handling element not found exception with proper error messages",
+  "framework": "selenium",
+  "code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\ndef setup_module(module):\n    global driver\n    driver = webdriver.Firefox()  # Use Firefox browser, replace with your preferred browser if needed\n\ndef teardown_module(module):\n    driver.quit()\n\ndef test_handle_element_not_found_exception():\n    \"\"\"\n    Test handling element not found exception with proper error messages\n    \"\"\"\n    url = \"https://the-internet.herokuapp.com/broken_links\"\n    driver.get(url)\n\n    try:\n        link = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, \"#content h3 a\")))\n        link.click()\n\n        invalid_link = WebDriverWait(driver, 10).until(\n            EC.not_exists(By.CSS_SELECTOR, \"#result > table > tbody > tr\"))\n    except Exception as e:\n        assert False, f\"Unexpected exception: {e}\"\n    else:\n        assert invalid_link is not None, \"Expected page to contain no valid links but it does.\"\n\ndef teardown_function(module):\n    driver.quit()",
+  "code_lines": 33
+}

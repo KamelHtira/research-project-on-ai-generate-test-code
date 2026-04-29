@@ -1,0 +1,22 @@
+{
+  "sample_id": "20260222_095924",
+  "total_errors": 1,
+  "is_valid": false,
+  "weighted_score": 1.0,
+  "error_counts": {
+    "syntax": 1,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 0
+  },
+  "errors": [
+    {
+      "category": "syntax",
+      "message": "invalid syntax",
+      "line": 37,
+      "severity": 1.0,
+      "suggestion": "Fix syntax near: assert await page.$eval('.flash.success', el => el.textContent === 'Your login was successful!')"
+    }
+  ]
+}

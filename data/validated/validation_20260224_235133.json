@@ -1,0 +1,36 @@
+{
+  "sample_id": "20260224_235133",
+  "total_errors": 3,
+  "is_valid": false,
+  "weighted_score": 1.4,
+  "error_counts": {
+    "syntax": 1,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 2
+  },
+  "errors": [
+    {
+      "category": "syntax",
+      "message": "invalid syntax",
+      "line": 21,
+      "severity": 1.0,
+      "suggestion": "Fix syntax near: search_result = await page.$eval('#content > div:nth-child(1) > p:nth-child(2) > a:nth-child(1)', el => el.textContent)"
+    },
+    {
+      "category": "style",
+      "message": "Line 21 exceeds 120 characters (127 chars)",
+      "line": 21,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 24 exceeds 120 characters (124 chars)",
+      "line": 24,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    }
+  ]
+}

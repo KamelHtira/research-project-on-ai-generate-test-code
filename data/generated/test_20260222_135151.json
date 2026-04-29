@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_135151",
+  "description": "Test network error handling by simulating offline mode and verifying error message",
+  "framework": "selenium",
+  "code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\n@pytest.fixture(scope=\"function\")\ndef driver():\n    driver = webdriver.Firefox()\n    yield driver\n    driver.quit()\n\ndef test_network_error(driver):\n    url = \"https://the-internet.herokuapp.com/connection\"\n    driver.get(url)\n\n    # Wait for the page to load and check if the network error message is displayed\n    WebDriverWait(driver, 10).until(EC.visibility_of_element_located((By.ID, \"network_error\")))\n    assert driver.find_element_by_id(\"network_error\").is_displayed()\n\ndef test_no_error_message_when_online(driver):\n    url = \"https://the-internet.herokuapp.com/\"\n    driver.get(url)\n\n    # Wait for the page to load and check if the network error message is NOT displayed\n    WebDriverWait(driver, 10).until(EC.invisibility_of_element_located((By.ID, \"network_error\")))\n    assert not driver.find_element_by_id(\"network_error\").is_displayed()",
+  "code_lines": 27
+}

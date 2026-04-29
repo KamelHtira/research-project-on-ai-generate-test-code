@@ -1,0 +1,43 @@
+{
+  "sample_id": "20260224_233451",
+  "total_errors": 4,
+  "is_valid": false,
+  "weighted_score": 1.4000000000000001,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 1,
+    "style": 3
+  },
+  "errors": [
+    {
+      "category": "semantic",
+      "message": "Test function 'test_table_row_inline_editing' has no assertions",
+      "line": 13,
+      "severity": 0.8,
+      "suggestion": "Add assert statements to validate behavior"
+    },
+    {
+      "category": "style",
+      "message": "Line 28 exceeds 120 characters (121 chars)",
+      "line": 28,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 36 exceeds 120 characters (146 chars)",
+      "line": 36,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_table_row_inline_editing' missing docstring",
+      "line": 13,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "sample_id": "20260222_123637",
+  "total_errors": 4,
+  "is_valid": false,
+  "weighted_score": 1.5,
+  "error_counts": {
+    "syntax": 0,
+    "import": 1,
+    "convention": 0,
+    "semantic": 0,
+    "style": 3
+  },
+  "errors": [
+    {
+      "category": "import",
+      "message": "'pytest' is used but not imported",
+      "line": null,
+      "severity": 0.9,
+      "suggestion": "Add: import pytest"
+    },
+    {
+      "category": "style",
+      "message": "Line 27 exceeds 120 characters (133 chars)",
+      "line": 27,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 28 exceeds 120 characters (129 chars)",
+      "line": 28,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_autocomplete' missing docstring",
+      "line": 20,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sample_id": "20260222_123445",
+  "total_errors": 3,
+  "is_valid": true,
+  "weighted_score": 0.6000000000000001,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 3
+  },
+  "errors": [
+    {
+      "category": "style",
+      "message": "Line 20 exceeds 120 characters (149 chars)",
+      "line": 20,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 23 exceeds 120 characters (129 chars)",
+      "line": 23,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_date_picker_input' missing docstring",
+      "line": 13,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

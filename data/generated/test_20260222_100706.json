@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_100706",
+  "description": "Test submitting a contact form with all required fields filled",
+  "framework": "selenium",
+  "code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\n@pytest.fixture(scope=\"function\")\ndef driver():\n    driver = webdriver.Firefox()\n    yield driver\n    driver.quit()\n\ndef test_submit_contact_form(driver):\n    \"\"\"Test submitting a contact form with all required fields filled\"\"\"\n\n    url = \"https://example.com\"\n    driver.get(url)\n\n    # Locators for the form elements and submit button\n    form = driver.find_element(By.ID, 'contact-form')\n    name_field = form.find_element(By.NAME, 'name')\n    email_field = form.find_element(By.NAME, 'email')\n    message_field = form.find_element(By.NAME, 'message')\n    submit_button = form.find_element(By.CSS_SELECTOR, '.submit-button')\n\n    # Fill in the required fields and click the submit button\n    name_field.send_keys(\"Test User\")\n    email_field.send_keys(\"test@example.com\")\n    message_field.send_keys(\"This is a test message.\")\n    submit_button.click()\n\n    # Wait for the success message to appear and verify it\n    success_message = WebDriverWait(driver, 10).until(\n        EC.presence_of_element_located((By.CSS_SELECTOR, '.success-message'))\n    )\n    assert success_message.is_displayed()",
+  "code_lines": 36
+}

@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_095924",
+  "description": "Test user login with valid credentials using Playwright sync API",
+  "framework": "playwright",
+  "code": "import asyncio\nfrom pytest import fixtures, mark\nimport playwright\n\n@fixture(scope=\"function\")\nasync def browser():\n    browser = await playwright.chromium.launch()\n    yield browser\n    await browser.close()\n\n@fixture\ndef page(browser):\n    page = yield from browser.new_page()\n    yield page\n    page.close()\n\n@mark.asyncio\ndef test_user_login(page, browser):\n    \"\"\"Test user login with valid credentials\"\"\"\n\n    async with browser.new_context():\n        await page.goto(\"https://the-internet.herokuapp.com/login\")\n\n        # Fill username input field\n        await page.fill('#username', 'tom')\n\n        # Fill password input field\n        await page.fill('#password', 'abc123')\n\n        # Click on the login button\n        await page.click('#login')\n\n        # Wait for the successful login message to appear\n        await page.wait_for_selector('.flash.success')\n\n        # Assert that the successful login message is visible\n        assert await page.$eval('.flash.success', el => el.textContent === 'Your login was successful!')\n\n# Run the tests using pytest command in terminal: pytest -vv test_login.py",
+  "code_lines": 39
+}

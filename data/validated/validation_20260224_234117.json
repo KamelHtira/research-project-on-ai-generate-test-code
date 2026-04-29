@@ -1,0 +1,57 @@
+{
+  "sample_id": "20260224_234117",
+  "total_errors": 6,
+  "is_valid": false,
+  "weighted_score": 2.4000000000000004,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 2,
+    "style": 4
+  },
+  "errors": [
+    {
+      "category": "semantic",
+      "message": "time.sleep() used instead of explicit waits",
+      "line": 29,
+      "severity": 0.8,
+      "suggestion": "Use WebDriverWait or playwright wait_for methods"
+    },
+    {
+      "category": "semantic",
+      "message": "time.sleep() used instead of explicit waits",
+      "line": 49,
+      "severity": 0.8,
+      "suggestion": "Use WebDriverWait or playwright wait_for methods"
+    },
+    {
+      "category": "style",
+      "message": "Line 24 exceeds 120 characters (141 chars)",
+      "line": 24,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 44 exceeds 120 characters (141 chars)",
+      "line": 44,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_infinite_scroll_loading' missing docstring",
+      "line": 13,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_infinite_scroll_loading_with_existing_items' missing docstring",
+      "line": 33,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

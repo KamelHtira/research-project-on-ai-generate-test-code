@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260224_211308",
+  "description": "Test that URL changes correctly after clicking a link",
+  "framework": "selenium",
+  "code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\n@pytest.fixture(scope=\"function\")\ndef driver():\n    driver = webdriver.Firefox()\n    yield driver\n    driver.quit()\n\n@pytest.mark.usefixtures(\"driver\")\ndef test_url_change_after_clicking_link(driver):\n    \"\"\"Test that URL changes correctly after clicking a link\"\"\"\n    base_url = \"https://the-internet.herokuapp.com\"\n    driver.get(f\"{base_url}/links\")\n\n    link_to_click = driver.find_element(By.CSS_SELECTOR, \".example > a\")\n    WebDriverWait(driver, 10).until(EC.element_to_be_clickable(link_to_click))\n    link_to_click.click()\n\n    assert driver.current_url != base_url + \"/links\"",
+  "code_lines": 23
+}

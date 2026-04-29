@@ -1,0 +1,1012 @@
+{
+  "samples": [
+    {
+      "original_errors": 0,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.008,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.0,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.007,
+        "reduction_pct": 0.0,
+        "iterations": 0,
+        "converged": true,
+        "strategies_used": {}
+      },
+      "metadata": {
+        "id": 1,
+        "category": "login",
+        "complexity": "simple",
+        "framework": "selenium",
+        "description": "Test user login with valid credentials on a demo website using Selenium"
+      }
+    },
+    {
+      "original_errors": 1,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.009,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Added docstring to test_invalid_password"
+        ]
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 206.614,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Fixed 1 style error(s) via model"
+        ]
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.023,
+        "reduction_pct": 100.0,
+        "iterations": 1,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 1
+        }
+      },
+      "metadata": {
+        "id": 2,
+        "category": "login",
+        "complexity": "simple",
+        "framework": "selenium",
+        "description": "Test login with invalid password and verify error message is displayed"
+      }
+    },
+    {
+      "original_errors": 1,
+      "rule_based_only": {
+        "errors_after": 1,
+        "time_seconds": 0.002,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 1,
+        "time_seconds": 226.188,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 1,
+        "time_seconds": 128.139,
+        "reduction_pct": 0.0,
+        "iterations": 2,
+        "converged": false,
+        "strategies_used": {
+          "rule_based": 1,
+          "model_based": 1
+        }
+      },
+      "metadata": {
+        "id": 3,
+        "category": "login",
+        "complexity": "simple",
+        "framework": "playwright",
+        "description": "Test user login with valid credentials using Playwright sync API"
+      }
+    },
+    {
+      "original_errors": 0,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.006,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.0,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.008,
+        "reduction_pct": 0.0,
+        "iterations": 0,
+        "converged": true,
+        "strategies_used": {}
+      },
+      "metadata": {
+        "id": 4,
+        "category": "navigation",
+        "complexity": "simple",
+        "framework": "selenium",
+        "description": "Test clicking navigation menu links and verifying page titles change"
+      }
+    },
+    {
+      "original_errors": 0,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.005,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.0,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.005,
+        "reduction_pct": 0.0,
+        "iterations": 0,
+        "converged": true,
+        "strategies_used": {}
+      },
+      "metadata": {
+        "id": 5,
+        "category": "navigation",
+        "complexity": "simple",
+        "framework": "selenium",
+        "description": "Test that clicking the logo redirects to the homepage"
+      }
+    },
+    {
+      "original_errors": 1,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.01,
+        "reduction_pct": 100.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 1,
+        "time_seconds": 241.019,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.03,
+        "reduction_pct": 100.0,
+        "iterations": 1,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 1
+        }
+      },
+      "metadata": {
+        "id": 6,
+        "category": "form",
+        "complexity": "simple",
+        "framework": "selenium",
+        "description": "Test submitting a contact form with all required fields filled"
+      }
+    },
+    {
+      "original_errors": 2,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.007,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Added docstring to test_form_validation"
+        ]
+      },
+      "model_based_only": {
+        "errors_after": 1,
+        "time_seconds": 197.203,
+        "reduction_pct": 50.0,
+        "fixes_applied": [
+          "Fixed 1 style error(s) via model"
+        ]
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.022,
+        "reduction_pct": 100.0,
+        "iterations": 1,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 1
+        }
+      },
+      "metadata": {
+        "id": 7,
+        "category": "form",
+        "complexity": "simple",
+        "framework": "selenium",
+        "description": "Test form validation by submitting empty required fields and checking error messages"
+      }
+    },
+    {
+      "original_errors": 2,
+      "rule_based_only": {
+        "errors_after": 1,
+        "time_seconds": 0.001,
+        "reduction_pct": 50.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 2,
+        "time_seconds": 182.306,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 1,
+        "time_seconds": 119.023,
+        "reduction_pct": 50.0,
+        "iterations": 3,
+        "converged": false,
+        "strategies_used": {
+          "rule_based": 2,
+          "model_based": 1
+        }
+      },
+      "metadata": {
+        "id": 8,
+        "category": "form",
+        "complexity": "simple",
+        "framework": "playwright",
+        "description": "Test filling and submitting a registration form using Playwright"
+      }
+    },
+    {
+      "original_errors": 1,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.007,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Added docstring to test_dropdown_selection"
+        ]
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 147.36,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Fixed 1 style error(s) via model"
+        ]
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.018,
+        "reduction_pct": 100.0,
+        "iterations": 1,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 1
+        }
+      },
+      "metadata": {
+        "id": 9,
+        "category": "form",
+        "complexity": "simple",
+        "framework": "selenium",
+        "description": "Test selecting an option from a dropdown menu and verifying the selection"
+      }
+    },
+    {
+      "original_errors": 3,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.011,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Added docstring to test_invalid_file_upload",
+          "Added docstring to test_file_upload"
+        ]
+      },
+      "model_based_only": {
+        "errors_after": 1,
+        "time_seconds": 268.183,
+        "reduction_pct": 66.7,
+        "fixes_applied": [
+          "Fixed 2 style error(s) via model"
+        ]
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.034,
+        "reduction_pct": 100.0,
+        "iterations": 1,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 1
+        }
+      },
+      "metadata": {
+        "id": 10,
+        "category": "form",
+        "complexity": "simple",
+        "framework": "selenium",
+        "description": "Test uploading a file through a file input and verifying the upload succeeded"
+      }
+    },
+    {
+      "original_errors": 2,
+      "rule_based_only": {
+        "errors_after": 1,
+        "time_seconds": 0.02,
+        "reduction_pct": 50.0,
+        "fixes_applied": [
+          "Renamed function assertExpectedResult -> test_assertExpectedResult",
+          "Added assertion to test_login"
+        ]
+      },
+      "model_based_only": {
+        "errors_after": 4,
+        "time_seconds": 335.242,
+        "reduction_pct": -100.0,
+        "fixes_applied": [
+          "Fixed 1 convention error(s) via model",
+          "Regression: 1 new semantic error(s)",
+          "Regression: 2 new style error(s)"
+        ]
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 174.082,
+        "reduction_pct": 100.0,
+        "iterations": 3,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 2,
+          "model_based": 1
+        }
+      },
+      "metadata": {
+        "id": 11,
+        "category": "data_driven",
+        "complexity": "medium",
+        "framework": "selenium",
+        "description": "Test login with multiple sets of credentials using pytest.mark.parametrize"
+      }
+    },
+    {
+      "original_errors": 2,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.013,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Added docstring to test_search_with_multiple_queries"
+        ]
+      },
+      "model_based_only": {
+        "errors_after": 1,
+        "time_seconds": 267.067,
+        "reduction_pct": 50.0,
+        "fixes_applied": [
+          "Fixed 1 style error(s) via model"
+        ]
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.038,
+        "reduction_pct": 100.0,
+        "iterations": 1,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 1
+        }
+      },
+      "metadata": {
+        "id": 12,
+        "category": "data_driven",
+        "complexity": "medium",
+        "framework": "selenium",
+        "description": "Test search functionality with multiple queries and verify result counts using parametrize"
+      }
+    },
+    {
+      "original_errors": 0,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.009,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.0,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.01,
+        "reduction_pct": 0.0,
+        "iterations": 0,
+        "converged": true,
+        "strategies_used": {}
+      },
+      "metadata": {
+        "id": 13,
+        "category": "data_driven",
+        "complexity": "medium",
+        "framework": "playwright",
+        "description": "Test form submission with various invalid inputs using parametrized test data"
+      }
+    },
+    {
+      "original_errors": 2,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.008,
+        "reduction_pct": 100.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 2,
+        "time_seconds": 213.497,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.026,
+        "reduction_pct": 100.0,
+        "iterations": 1,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 1
+        }
+      },
+      "metadata": {
+        "id": 14,
+        "category": "wait_handling",
+        "complexity": "medium",
+        "framework": "selenium",
+        "description": "Test loading dynamic content with explicit WebDriverWait and expected_conditions"
+      }
+    },
+    {
+      "original_errors": 1,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.004,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Added docstring to test_ajax_spinner"
+        ]
+      },
+      "model_based_only": {
+        "errors_after": 1,
+        "time_seconds": 153.46,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.018,
+        "reduction_pct": 100.0,
+        "iterations": 1,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 1
+        }
+      },
+      "metadata": {
+        "id": 15,
+        "category": "wait_handling",
+        "complexity": "medium",
+        "framework": "selenium",
+        "description": "Test waiting for an AJAX spinner to disappear before asserting content"
+      }
+    },
+    {
+      "original_errors": 1,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.008,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Added import: import pytest"
+        ]
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 227.44,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Fixed 1 import error(s) via model"
+        ]
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.024,
+        "reduction_pct": 100.0,
+        "iterations": 1,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 1
+        }
+      },
+      "metadata": {
+        "id": 16,
+        "category": "wait_handling",
+        "complexity": "medium",
+        "framework": "playwright",
+        "description": "Test waiting for a network response before checking page content using Playwright"
+      }
+    },
+    {
+      "original_errors": 0,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.007,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.0,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.009,
+        "reduction_pct": 0.0,
+        "iterations": 0,
+        "converged": true,
+        "strategies_used": {}
+      },
+      "metadata": {
+        "id": 17,
+        "category": "assertions",
+        "complexity": "medium",
+        "framework": "selenium",
+        "description": "Test that a success toast notification appears after form submission"
+      }
+    },
+    {
+      "original_errors": 2,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.009,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Added docstring to test_incorrect_number_of_rows_after_filtering",
+          "Added docstring to test_correct_number_of_rows_after_filtering"
+        ]
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 233.534,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Fixed 2 style error(s) via model"
+        ]
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.027,
+        "reduction_pct": 100.0,
+        "iterations": 1,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 1
+        }
+      },
+      "metadata": {
+        "id": 18,
+        "category": "assertions",
+        "complexity": "medium",
+        "framework": "selenium",
+        "description": "Test that a table displays the correct number of rows after filtering"
+      }
+    },
+    {
+      "original_errors": 1,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.006,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Added assertion to test_url_change_after_clicking_link"
+        ]
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 170.313,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Fixed 1 semantic error(s) via model"
+        ]
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.017,
+        "reduction_pct": 100.0,
+        "iterations": 1,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 1
+        }
+      },
+      "metadata": {
+        "id": 19,
+        "category": "assertions",
+        "complexity": "medium",
+        "framework": "selenium",
+        "description": "Test that URL changes correctly after clicking a link"
+      }
+    },
+    {
+      "original_errors": 2,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.006,
+        "reduction_pct": 100.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 1,
+        "time_seconds": 158.664,
+        "reduction_pct": 50.0,
+        "fixes_applied": [
+          "Fixed 1 style error(s) via model"
+        ]
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.019,
+        "reduction_pct": 100.0,
+        "iterations": 1,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 1
+        }
+      },
+      "metadata": {
+        "id": 20,
+        "category": "fixtures",
+        "complexity": "medium",
+        "framework": "selenium",
+        "description": "Test using a pytest fixture that sets up and tears down a Selenium WebDriver"
+      }
+    },
+    {
+      "original_errors": 0,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.005,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.0,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.005,
+        "reduction_pct": 0.0,
+        "iterations": 0,
+        "converged": true,
+        "strategies_used": {}
+      },
+      "metadata": {
+        "id": 21,
+        "category": "fixtures",
+        "complexity": "medium",
+        "framework": "playwright",
+        "description": "Test using a pytest fixture for Playwright browser context setup and teardown"
+      }
+    },
+    {
+      "original_errors": 0,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.006,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.0,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.007,
+        "reduction_pct": 0.0,
+        "iterations": 0,
+        "converged": true,
+        "strategies_used": {}
+      },
+      "metadata": {
+        "id": 22,
+        "category": "fixtures",
+        "complexity": "medium",
+        "framework": "selenium",
+        "description": "Test using a session-scoped fixture for browser reuse across multiple tests"
+      }
+    },
+    {
+      "original_errors": 3,
+      "rule_based_only": {
+        "errors_after": 2,
+        "time_seconds": 0.001,
+        "reduction_pct": 33.3,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 1,
+        "time_seconds": 247.615,
+        "reduction_pct": 66.7,
+        "fixes_applied": [
+          "Fixed 1 syntax error(s) via model",
+          "Fixed 1 style error(s) via model"
+        ]
+      },
+      "combined_iterative": {
+        "errors_after": 2,
+        "time_seconds": 428.387,
+        "reduction_pct": 33.3,
+        "iterations": 5,
+        "converged": false,
+        "strategies_used": {
+          "rule_based": 3,
+          "model_based": 2
+        }
+      },
+      "metadata": {
+        "id": 23,
+        "category": "error_handling",
+        "complexity": "complex",
+        "framework": "selenium",
+        "description": "Test handling element not found exception with proper error messages"
+      }
+    },
+    {
+      "original_errors": 0,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.007,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.0,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.005,
+        "reduction_pct": 0.0,
+        "iterations": 0,
+        "converged": true,
+        "strategies_used": {}
+      },
+      "metadata": {
+        "id": 24,
+        "category": "error_handling",
+        "complexity": "complex",
+        "framework": "selenium",
+        "description": "Test timeout handling when an element takes too long to appear"
+      }
+    },
+    {
+      "original_errors": 2,
+      "rule_based_only": {
+        "errors_after": 1,
+        "time_seconds": 0.013,
+        "reduction_pct": 50.0,
+        "fixes_applied": [
+          "Added docstring to test_flaky_element_interaction"
+        ]
+      },
+      "model_based_only": {
+        "errors_after": 2,
+        "time_seconds": 289.972,
+        "reduction_pct": 0.0,
+        "fixes_applied": [
+          "Fixed 1 convention error(s) via model",
+          "Regression: 1 new style error(s)"
+        ]
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 257.153,
+        "reduction_pct": 100.0,
+        "iterations": 3,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 2,
+          "model_based": 1
+        }
+      },
+      "metadata": {
+        "id": 25,
+        "category": "error_handling",
+        "complexity": "complex",
+        "framework": "selenium",
+        "description": "Test retry logic for flaky element interactions using a custom retry decorator"
+      }
+    },
+    {
+      "original_errors": 0,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.011,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.0,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.013,
+        "reduction_pct": 0.0,
+        "iterations": 0,
+        "converged": true,
+        "strategies_used": {}
+      },
+      "metadata": {
+        "id": 26,
+        "category": "page_object",
+        "complexity": "complex",
+        "framework": "selenium",
+        "description": "Test login using a Page Object Model pattern with LoginPage class"
+      }
+    },
+    {
+      "original_errors": 4,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.016,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Added docstring to test_add_product_to_cart"
+        ]
+      },
+      "model_based_only": {
+        "errors_after": 3,
+        "time_seconds": 236.709,
+        "reduction_pct": 25.0,
+        "fixes_applied": [
+          "Fixed 1 style error(s) via model"
+        ]
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.03,
+        "reduction_pct": 100.0,
+        "iterations": 1,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 1
+        }
+      },
+      "metadata": {
+        "id": 27,
+        "category": "page_object",
+        "complexity": "complex",
+        "framework": "selenium",
+        "description": "Test shopping cart flow using Page Object classes for ProductPage and CartPage"
+      }
+    },
+    {
+      "original_errors": 1,
+      "rule_based_only": {
+        "errors_after": 1,
+        "time_seconds": 0.01,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 1,
+        "time_seconds": 229.576,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 1,
+        "time_seconds": 117.716,
+        "reduction_pct": 0.0,
+        "iterations": 2,
+        "converged": false,
+        "strategies_used": {
+          "rule_based": 1,
+          "model_based": 1
+        }
+      },
+      "metadata": {
+        "id": 28,
+        "category": "page_object",
+        "complexity": "complex",
+        "framework": "playwright",
+        "description": "Test multi-page navigation using Page Object pattern with Playwright"
+      }
+    },
+    {
+      "original_errors": 2,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.008,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Added docstring to test_login_via_ui_with_invalid_credentials",
+          "Added docstring to test_create_user_and_login_via_ui"
+        ]
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 237.852,
+        "reduction_pct": 100.0,
+        "fixes_applied": [
+          "Fixed 2 style error(s) via model"
+        ]
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.024,
+        "reduction_pct": 100.0,
+        "iterations": 1,
+        "converged": true,
+        "strategies_used": {
+          "rule_based": 1
+        }
+      },
+      "metadata": {
+        "id": 29,
+        "category": "api_integration",
+        "complexity": "complex",
+        "framework": "selenium",
+        "description": "Test creating a user via API, then logging in via UI and verifying the dashboard"
+      }
+    },
+    {
+      "original_errors": 0,
+      "rule_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.008,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "model_based_only": {
+        "errors_after": 0,
+        "time_seconds": 0.0,
+        "reduction_pct": 0.0,
+        "fixes_applied": []
+      },
+      "combined_iterative": {
+        "errors_after": 0,
+        "time_seconds": 0.008,
+        "reduction_pct": 0.0,
+        "iterations": 0,
+        "converged": true,
+        "strategies_used": {}
+      },
+      "metadata": {
+        "id": 30,
+        "category": "api_integration",
+        "complexity": "complex",
+        "framework": "selenium",
+        "description": "Test deleting an item via API and verifying it disappears from the UI"
+      }
+    }
+  ]
+}

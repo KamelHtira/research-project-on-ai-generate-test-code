@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_140128",
+  "description": "Test responsive layout breakpoints with parametrized viewport sizes",
+  "framework": "playwright",
+  "code": "import pytest\nfrom playwright.sync_api import Playwright, browsers, Page\n\n@pytest.fixture(scope=\"function\")\ndef browser():\n    yield Playwright().start()\n    yield from yielded.close()\n\nDEMO_URL = \"https://the-internet.herokuapp.com\"\n\n@pytest.mark.parametrize(\"width, height\", [(320, 480), (768, 1024), (1024, 768)])\ndef test_responsive_layout_breakpoints(browser, width, height):\n    \"\"\"\n    Test responsive layout breakpoints with parametrized viewport sizes.\n    \"\"\"\n\n    async with browser.new_page() as page:\n        await page.goto(DEMO_URL)\n        await page.setViewportSize({\"width\": width, \"height\": height})\n\n        # Replace the following selectors and assertions according to your needs.\n        mobile_element = await page.wait_for_selector('css selector for mobile view element')\n        desktop_element = await page.wait_for_selector('css selector for desktop view element')\n\n        if width < 768:\n            assert mobile_element is not None\n            assert desktop_element is None\n        elif width >= 768:\n            assert mobile_element is None or mobile_element is not None\n            assert desktop_element is not None",
+  "code_lines": 30
+}

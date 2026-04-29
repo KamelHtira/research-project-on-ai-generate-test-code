@@ -1,0 +1,36 @@
+{
+  "sample_id": "20260224_211620",
+  "total_errors": 3,
+  "is_valid": false,
+  "weighted_score": 1.9,
+  "error_counts": {
+    "syntax": 0,
+    "import": 1,
+    "convention": 2,
+    "semantic": 0,
+    "style": 0
+  },
+  "errors": [
+    {
+      "category": "import",
+      "message": "'pytest' is used but not imported",
+      "line": null,
+      "severity": 0.9,
+      "suggestion": "Add: import pytest"
+    },
+    {
+      "category": "convention",
+      "message": "No test function found (must start with test_)",
+      "line": null,
+      "severity": 0.5,
+      "suggestion": "Rename functions to start with test_"
+    },
+    {
+      "category": "convention",
+      "message": "'setup' found without @pytest.fixture decorator",
+      "line": 6,
+      "severity": 0.5,
+      "suggestion": "Use @pytest.fixture for setup functions"
+    }
+  ]
+}

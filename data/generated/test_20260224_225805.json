@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260224_225805",
+  "description": "Test that locked account shows appropriate lockout message after failed attempts",
+  "framework": "playwright",
+  "code": "import asyncio\nfrom pytest import fixture, mark\nimport playwright\n\n@fixture(scope=\"module\")\nasync def browser():\n    browser = await playwright.chromium.launch()\n    yield browser\n    await browser.close()\n\n@mark.asyncio\nasync def test_locked_account_message(browser):\n    \"\"\"Test that locked account shows appropriate lockout message after failed attempts\"\"\"\n\n    # Open the demo page\n    page = await browser.new_page()\n    url = \"https://the-internet.herokuapp.com/password_policy\"\n    await page.goto(url)\n\n    # Enter incorrect password multiple times\n    for _ in range(5):\n        await page.fill('#login', 'incorrect_password')\n        await page.click('#form > button')\n        await page.wait_for_selector('#flash')\n\n    # Check the lockout message is displayed\n    lockout_message = await page.$eval('#flash', el => el.textContent)\n    assert lockout_message == 'You have reached max failed attempts.'",
+  "code_lines": 28
+}

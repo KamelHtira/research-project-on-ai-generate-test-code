@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260224_233249",
+  "description": "Test sorting a table by clicking column headers and verifying order",
+  "framework": "selenium",
+  "code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\n@pytest.fixture(scope='function')\ndef driver():\n    driver = webdriver.Firefox()\n    yield driver\n    driver.quit()\n\ndef test_sort_table(driver):\n    url = \"https://the-internet.herokuapp.com/tables\"\n    driver.get(url)\n\n    table = driver.find_element(By.ID, 'table1')\n    headers = table.find_elements(By.TAG_NAME, 'th')\n\n    for header in headers:\n        original_order = []\n        row_values = table.find_elements(By.TAG_NAME, 'tr')[1:]\n        for row in row_values:\n            cells = row.find_elements(By.TAG_NAME, 'td')\n            original_order.append(cells[header.index].text)\n\n        header.click()\n        WebDriverWait(driver, 10).until(\n            EC.refreshed(EC.staleness_of(table))\n        )\n\n        sorted_row_values = table.find_elements(By.TAG_NAME, 'tr')[1:]\n        sorted_order = []\n        for row in sorted_row_values:\n            cells = row.find_elements(By.TAG_NAME, 'td')\n            sorted_order.append(cells[header.index].text)\n\n        assert sorted_order != original_order, f\"Column '{header.text}' is not sorted correctly.\"",
+  "code_lines": 38
+}

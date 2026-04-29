@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260224_233706",
+  "description": "Test table filtering by entering text in a filter input and verifying rows",
+  "framework": "playwright",
+  "code": "import asyncio\nfrom pytest import fixture, mark\nimport playwright\n\n@fixture(scope=\"module\")\nasync def browser():\n    browser = await playwright.chromium.launch()\n    yield browser\n    await browser.close()\n\n@mark.asyncio\nasync def test_table_filtering(browser):\n    \"\"\"Test table filtering by entering text in a filter input and verifying rows\"\"\"\n\n    async with browser.new_tab() as page:\n        await page.goto(\"https://the-internet.herokuapp.com/tables\")\n\n        # Wait for the table to load\n        await page.wait_for_selector(\"#table1\")\n\n        # Get the filter input and fill it with a test value\n        filter_input = await page.$('#tableFilterInput')\n        await filter_input.fill('Test Value')\n        await filter_input.press('Enter')\n\n        # Wait for the table to update with the filtered rows\n        await page.wait_for_selector(\"#table1 td:contains(Test Value)\")\n\n        # Verify that at least one row contains the test value\n        rows = await page.$$eval('#table1 tr', lambda rows: len([row for row in rows if row.textContent.split('\\n')[-2].strip() == 'Test Value']))\n        assert rows >= 1",
+  "code_lines": 31
+}

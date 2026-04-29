@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260224_211620",
+  "description": "Test using a pytest fixture for Playwright browser context setup and teardown",
+  "framework": "playwright",
+  "code": "import asyncio\nfrom playwright.async_api import Playwright, Browser, Page\n\n# Fixture for initializing and closing a browser instance\n@asyncio.coroutine\ndef setup(playwright):\n    browser = yield from playwright.chromium.launch()\n    page = yield from browser.new_page()\n    yield from page.goto('https://the-internet.herokuapp.com')\n    yield from page.wait_for_load_state()\n    return browser, page\n\n@asyncio.coroutine\ndef teardown(browser, page):\n    yield from page.close()\n    yield from browser.close()\n\n# Test function for example scenario\n@pytest.mark.asyncio\n@pytest.fixture(scope=\"function\")\nasync def test_playwright_example(playwright):\n    \"\"\"\n    Tests Playwright browser context setup and teardown using pytest fixture.\n    \"\"\"\n    with asyncio.task(setup(playwright)) as coro:\n        browser, page = await coro\n\n        # Your test assertions here\n        assert await page.is_url('https://the-internet.herokuapp.com')\n\n        yield\n\n    await teardown(browser, page)",
+  "code_lines": 33
+}

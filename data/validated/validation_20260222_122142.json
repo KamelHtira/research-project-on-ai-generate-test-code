@@ -1,0 +1,85 @@
+{
+  "sample_id": "20260222_122142",
+  "total_errors": 10,
+  "is_valid": true,
+  "weighted_score": 2.0,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 10
+  },
+  "errors": [
+    {
+      "category": "style",
+      "message": "Line 18 exceeds 120 characters (153 chars)",
+      "line": 18,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 23 exceeds 120 characters (173 chars)",
+      "line": 23,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 24 exceeds 120 characters (172 chars)",
+      "line": 24,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 25 exceeds 120 characters (156 chars)",
+      "line": 25,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 26 exceeds 120 characters (156 chars)",
+      "line": 26,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 29 exceeds 120 characters (166 chars)",
+      "line": 29,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 30 exceeds 120 characters (192 chars)",
+      "line": 30,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 48 exceeds 120 characters (148 chars)",
+      "line": 48,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 50 exceeds 120 characters (219 chars)",
+      "line": 50,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_multi_step_form' missing docstring",
+      "line": 13,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

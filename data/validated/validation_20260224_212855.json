@@ -1,0 +1,14 @@
+{
+  "sample_id": "20260224_212855",
+  "total_errors": 0,
+  "is_valid": true,
+  "weighted_score": 0,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 0
+  },
+  "errors": []
+}

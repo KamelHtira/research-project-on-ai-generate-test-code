@@ -1,0 +1,36 @@
+{
+  "sample_id": "20260222_101938",
+  "total_errors": 3,
+  "is_valid": true,
+  "weighted_score": 0.6000000000000001,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 3
+  },
+  "errors": [
+    {
+      "category": "style",
+      "message": "Line 23 exceeds 120 characters (121 chars)",
+      "line": 23,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_upload_file' missing docstring",
+      "line": 13,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_upload_invalid_file' missing docstring",
+      "line": 26,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

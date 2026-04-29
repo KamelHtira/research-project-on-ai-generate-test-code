@@ -1,0 +1,29 @@
+{
+  "sample_id": "20260222_144619",
+  "total_errors": 2,
+  "is_valid": false,
+  "weighted_score": 1.2,
+  "error_counts": {
+    "syntax": 1,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 1
+  },
+  "errors": [
+    {
+      "category": "syntax",
+      "message": "invalid syntax",
+      "line": 27,
+      "severity": 1.0,
+      "suggestion": "Fix syntax near: first_focusable_element = await page.$eval(\"#sampleModalDialog\", (el) => el.querySelector(':focusable').firstChild)"
+    },
+    {
+      "category": "style",
+      "message": "Line 27 exceeds 120 characters (123 chars)",
+      "line": 27,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    }
+  ]
+}

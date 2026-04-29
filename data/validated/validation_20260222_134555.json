@@ -1,0 +1,43 @@
+{
+  "sample_id": "20260222_134555",
+  "total_errors": 4,
+  "is_valid": true,
+  "weighted_score": 0.8,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 4
+  },
+  "errors": [
+    {
+      "category": "style",
+      "message": "Line 24 exceeds 120 characters (134 chars)",
+      "line": 24,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 30 exceeds 120 characters (145 chars)",
+      "line": 30,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_sidebar_menu' missing docstring",
+      "line": 13,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_sidebar_collapse' missing docstring",
+      "line": 26,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

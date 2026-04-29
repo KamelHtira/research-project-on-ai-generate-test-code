@@ -1,0 +1,43 @@
+{
+  "sample_id": "20260222_145257",
+  "total_errors": 4,
+  "is_valid": true,
+  "weighted_score": 0.8,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 4
+  },
+  "errors": [
+    {
+      "category": "style",
+      "message": "Line 38 exceeds 120 characters (153 chars)",
+      "line": 38,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 40 exceeds 120 characters (132 chars)",
+      "line": 40,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_color_contrast' missing docstring",
+      "line": 21,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_element_contrast' missing docstring",
+      "line": 37,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

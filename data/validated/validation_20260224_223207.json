@@ -1,0 +1,43 @@
+{
+  "sample_id": "20260224_223207",
+  "total_errors": 4,
+  "is_valid": true,
+  "weighted_score": 0.8,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 4
+  },
+  "errors": [
+    {
+      "category": "style",
+      "message": "Line 23 exceeds 120 characters (121 chars)",
+      "line": 23,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 38 exceeds 120 characters (121 chars)",
+      "line": 38,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_search_bar' missing docstring",
+      "line": 13,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_non_existent_search' missing docstring",
+      "line": 28,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260224_202354",
+  "description": "Test clicking navigation menu links and verifying page titles change",
+  "framework": "selenium",
+  "code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\n@pytest.fixture(scope='function')\ndef driver():\n    browser = webdriver.Firefox()\n    yield browser\n    browser.quit()\n\ndef test_nav_menu_link_click(driver):\n    \"\"\"Test clicking navigation menu links and verifying page titles change\"\"\"\n    url = \"https://the-internet.herokuapp.com\"\n    driver.get(url)\n\n    nav_menu = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, 'nav ul')))\n    links = nav_menu.find_elements(By.TAG_NAME, 'a')\n\n    for link in links:\n        page_title_before_click = driver.title\n        link.click()\n        WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, 'h1')))\n        page_title_after_click = driver.find_element(By.CSS_SELECTOR, 'h1').text\n        assert page_title_after_click != page_title_before_click",
+  "code_lines": 26
+}

@@ -1,0 +1,43 @@
+{
+  "sample_id": "20260222_132934",
+  "total_errors": 4,
+  "is_valid": false,
+  "weighted_score": 1.6,
+  "error_counts": {
+    "syntax": 1,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 3
+  },
+  "errors": [
+    {
+      "category": "syntax",
+      "message": "invalid syntax",
+      "line": 39,
+      "severity": 1.0,
+      "suggestion": "Fix syntax near: assert len(await page2.$$('body')) == 3, \"Incorrect number of bodies in the second tab\""
+    },
+    {
+      "category": "style",
+      "message": "Line 17 exceeds 120 characters (148 chars)",
+      "line": 17,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 25 exceeds 120 characters (123 chars)",
+      "line": 25,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 30 exceeds 120 characters (175 chars)",
+      "line": 30,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    }
+  ]
+}

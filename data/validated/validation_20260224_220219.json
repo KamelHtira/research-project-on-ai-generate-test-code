@@ -1,0 +1,36 @@
+{
+  "sample_id": "20260224_220219",
+  "total_errors": 3,
+  "is_valid": true,
+  "weighted_score": 0.6000000000000001,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 0,
+    "style": 3
+  },
+  "errors": [
+    {
+      "category": "style",
+      "message": "Line 23 exceeds 120 characters (140 chars)",
+      "line": 23,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 36 exceeds 120 characters (146 chars)",
+      "line": 36,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 42 exceeds 120 characters (150 chars)",
+      "line": 42,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    }
+  ]
+}

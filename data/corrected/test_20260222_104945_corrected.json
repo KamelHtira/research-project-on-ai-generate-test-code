@@ -1,0 +1,10 @@
+{
+  "sample_id": "20260222_104945",
+  "original_code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\n@pytest.fixture(scope=\"function\")\ndef driver():\n    driver = webdriver.Firefox()\n    yield driver\n    driver.quit()\n\ndef test_url_change_after_clicking_link(driver):\n    url = \"https://the-internet.herokuapp.com/navigation\"\n    driver.get(url)\n\n    main_link = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.ID, 'content')))\n    main_link.click()\n\n    assert driver.current_url != url\n\ndef test_invalid_link(driver):\n    url = \"https://the-internet.herokuapp.com/broken\"\n    driver.get(url)\n\n    broken_link = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.ID, 'content')))\n\n    with pytest.raises(NoSuchElementException):\n        broken_link.click()",
+  "corrected_code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\n@pytest.fixture(scope=\"function\")\ndef driver():\n    driver = webdriver.Firefox()\n    yield driver\n    driver.quit()\n\ndef test_url_change_after_clicking_link(driver):\n    \"\"\"Test url change after clicking link.\"\"\"\n    url = \"https://the-internet.herokuapp.com/navigation\"\n    driver.get(url)\n\n    main_link = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.ID, 'content')))\n    main_link.click()\n\n    assert driver.current_url != url\n\ndef test_invalid_link(driver):\n    \"\"\"Test invalid link.\"\"\"\n    url = \"https://the-internet.herokuapp.com/broken\"\n    driver.get(url)\n\n    broken_link = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.ID, 'content')))\n\n    with pytest.raises(NoSuchElementException):\n        broken_link.click()",
+  "iterations": 1,
+  "converged": true,
+  "strategies_used": {
+    "rule_based": 1
+  }
+}

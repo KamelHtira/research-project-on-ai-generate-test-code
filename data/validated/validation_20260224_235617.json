@@ -1,0 +1,57 @@
+{
+  "sample_id": "20260224_235617",
+  "total_errors": 6,
+  "is_valid": false,
+  "weighted_score": 1.8,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 1,
+    "style": 5
+  },
+  "errors": [
+    {
+      "category": "semantic",
+      "message": "Test function 'test_bulk_delete_multiple_table_rows' has no assertions",
+      "line": 16,
+      "severity": 0.8,
+      "suggestion": "Add assert statements to validate behavior"
+    },
+    {
+      "category": "style",
+      "message": "Line 24 exceeds 120 characters (157 chars)",
+      "line": 24,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 25 exceeds 120 characters (158 chars)",
+      "line": 25,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 31 exceeds 120 characters (131 chars)",
+      "line": 31,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 35 exceeds 120 characters (173 chars)",
+      "line": 35,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_bulk_delete_multiple_table_rows' missing docstring",
+      "line": 16,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_101938",
+  "description": "Test uploading a file through a file input and verifying the upload succeeded",
+  "framework": "selenium",
+  "code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\n@pytest.fixture(scope=\"function\")\ndef driver():\n    driver = webdriver.Firefox()\n    yield driver\n    driver.quit()\n\ndef test_upload_file(driver):\n    url = \"https://the-internet.herokuapp.com/forms\"\n    driver.get(url)\n\n    file_input_field = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'file-upload')))\n    file_input_field.send_keys('/path/to/your/test_file')\n\n    submit_button = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, '//input[@type=\"submit\"]')))\n    submit_button.click()\n\n    success_message = WebDriverWait(driver, 10).until(EC.visibility_of_element_located((By.CSS_SELECTOR, '#result > p')))\n    assert 'File Uploaded Successfully!' == success_message.text\n\ndef test_upload_invalid_file(driver):\n    url = \"https://the-internet.herokuapp.com/forms\"\n    driver.get(url)\n\n    file_input_field = WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, 'file-upload')))\n    with pytest.raises(WebDriverException):\n        file_input_field.send_keys('/path/to/invalid_file')",
+  "code_lines": 32
+}

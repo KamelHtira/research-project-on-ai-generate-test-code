@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260222_132127",
+  "description": "Test lazy-loaded images appear when scrolling into viewport",
+  "framework": "selenium",
+  "code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support import expected_conditions as EC\nfrom selenium.webdriver.support.ui import WebDriverWait\n\nCHROME_DRIVER_PATH = \"/path/to/chromedriver\"\nURL = \"https://the-internet.herokuapp.com/lazy_loading\"\n\n@pytest.fixture(scope=\"function\")\ndef driver():\n    driver = webdriver.Chrome(executable_path=CHROME_DRIVER_PATH)\n    yield driver\n    driver.quit()\n\ndef test_lazy_loaded_images(driver):\n    \"\"\"\n    Test lazy-loaded images appear when scrolling into viewport\n    \"\"\"\n    driver.get(URL)\n    wait = WebDriverWait(driver, 10)\n\n    # Scroll to the bottom of the page\n    for _ in range(5):\n        driver.execute_script(\"window.scrollTo(0, document.body.scrollHeight);\")\n        wait.until(EC.presence_of_all_elements_located((By.CSS_SELECTOR, \".example img[data-original]\")))\n\n    # Assert that all images are loaded (visible and with non-default src attribute)\n    visible_images = driver.find_elements(By.CSS_SELECTOR, \".example img[data-original]:not([src])\")\n    assert not visible_images, \"Not all lazy-loaded images have been loaded\"",
+  "code_lines": 30
+}

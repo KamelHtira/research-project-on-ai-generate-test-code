@@ -1,0 +1,7 @@
+{
+  "sample_id": "20260225_000932",
+  "description": "Test that pagination displays correct total count and current page number",
+  "framework": "selenium",
+  "code": "import pytest\nfrom selenium import webdriver\nfrom selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\n\n@pytest.fixture(scope=\"function\")\ndef driver():\n    driver = webdriver.Firefox()\n    yield driver\n    driver.quit()\n\ndef test_pagination_total_count_and_current_page(driver):\n    url = \"https://the-internet.herokuapp.com/pagination\"\n    driver.get(url)\n\n    total_pages = WebDriverWait(driver, 10).until(\n        EC.presence_of_element_located((By.CSS_SELECTOR, \".tc-pagination .page-links li:last-child a\"))\n    ).text\n    total_pages = int(total_pages.strip())\n\n    current_page = WebDriverWait(driver, 10).until(\n        EC.presence_of_element_located((By.CSS_SELECTOR, \".tc-pagination .selected\"))\n    ).text\n    current_page = int(current_page.strip())\n\n    assert total_pages > 1, \"Expected pagination to have more than one page\"\n    assert 1 <= current_page <= total_pages, \"Current page number should be between 1 and the total pages\"",
+  "code_lines": 28
+}

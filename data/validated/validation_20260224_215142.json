@@ -1,0 +1,22 @@
+{
+  "sample_id": "20260224_215142",
+  "total_errors": 1,
+  "is_valid": false,
+  "weighted_score": 0.9,
+  "error_counts": {
+    "syntax": 0,
+    "import": 1,
+    "convention": 0,
+    "semantic": 0,
+    "style": 0
+  },
+  "errors": [
+    {
+      "category": "import",
+      "message": "'pytest' is used but not imported",
+      "line": null,
+      "severity": 0.9,
+      "suggestion": "Add: import pytest"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "sample_id": "20260224_220512",
+  "total_errors": 7,
+  "is_valid": false,
+  "weighted_score": 2.6,
+  "error_counts": {
+    "syntax": 0,
+    "import": 0,
+    "convention": 0,
+    "semantic": 2,
+    "style": 5
+  },
+  "errors": [
+    {
+      "category": "semantic",
+      "message": "Test function 'test_setup' has no assertions",
+      "line": 49,
+      "severity": 0.8,
+      "suggestion": "Add assert statements to validate behavior"
+    },
+    {
+      "category": "semantic",
+      "message": "Test function 'test_teardown' has no assertions",
+      "line": 52,
+      "severity": 0.8,
+      "suggestion": "Add assert statements to validate behavior"
+    },
+    {
+      "category": "style",
+      "message": "Line 19 exceeds 120 characters (122 chars)",
+      "line": 19,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Line 46 exceeds 120 characters (136 chars)",
+      "line": 46,
+      "severity": 0.2,
+      "suggestion": "Break line into multiple lines"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_complete_checkout_flow' missing docstring",
+      "line": 8,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_setup' missing docstring",
+      "line": 49,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    },
+    {
+      "category": "style",
+      "message": "Test function 'test_teardown' missing docstring",
+      "line": 52,
+      "severity": 0.2,
+      "suggestion": "Add a docstring describing what the test verifies"
+    }
+  ]
+}
