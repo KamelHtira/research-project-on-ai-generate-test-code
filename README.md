@@ -54,11 +54,11 @@ Generates one test, validates it, corrects it, and prints before/after error cou
 python main.py demo "Test login page with invalid credentials using Selenium"
 ```
 
-### Validate only (no Ollama needed)
+### Validate only (no correction step)
 ```bash
 python main.py validate
 ```
-Generates and validates 5 samples without running any correction. Good for checking the validator works.
+Generates and validates 5 samples without running any correction. Good for quickly checking error detection.
 
 ### Run a batch experiment
 ```bash
@@ -78,7 +78,7 @@ Runs rule-based, model-based, and combined iterative correction on the same samp
 
 | Command | Ollama needed | What it does |
 |---|---|---|
-| `python main.py validate` | No | Generate + validate 5 samples, print errors |
+| `python main.py validate` | Yes | Generate + validate 5 samples, print errors (no correction) |
 | `python main.py demo` | Yes | Full pipeline on 1 sample, print corrected code |
 | `python main.py demo "..."` | Yes | Same with a custom description |
 | `python main.py experiment --num-samples N` | Yes | Batch run on N samples, save to `data/` |
